@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of a TYBCS student and aspiring web developer.">
+  <title>Pratiksha Potdar | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">PP<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link nav-contact">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR INTERNSHIP OPPORTUNITIES</p>
+          <h1>Hello, I'm <span>Pratiksha</span><br>Shubhangi Potdar.</h1>
+          <h2>Aspiring Web Developer</h2>
+          <p class="hero-description">I am a TYBCS student who enjoys creating clean, responsive and user-friendly websites. I love learning new technologies and turning ideas into practical projects.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore My Work <span>↗</span></a>
+            <a class="btn btn-outline" href="#contact">Let's Connect</a>
+          </div>
+          <div class="social-note">
+            <span>Based in India</span><span class="tiny-line"></span><span>Open to learning & collaboration</span>
+          </div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="profile-initials">PP</div>
+            <span class="profile-label">WEB DEVELOPER</span>
+            <div class="profile-bottom"><span>Curious mind.</span><span>Creative work.</span></div>
+          </div>
+          <div class="floating-tag tag-code"> &lt;/&gt; HTML · CSS · JS</div>
+          <div class="floating-tag tag-star">✦ Keep creating</div>
+          <div class="spark spark-one">✳</div><div class="spark spark-two">✦</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-column">
+        <div class="section-heading reveal">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2>A little about <span>me.</span></h2>
+          <p class="section-intro">A student, a learner and an aspiring developer building skills one project at a time.</p>
+        </div>
+        <div class="about-content reveal">
+          <p>I am pursuing a Bachelor of Science in Computer Science (TYBCS). I have a basic foundation in programming and web technologies, and I am interested in front-end and full-stack web development.</p>
+          <p>I enjoy designing simple interfaces, solving problems and learning by building. My goal is to gain practical industry experience through an internship and keep growing as a developer.</p>
+          <div class="info-grid">
+            <div><span class="info-label">EDUCATION</span><strong>B.Sc. Computer Science</strong><small>Third Year (TYBCS)</small></div>
+            <div><span class="info-label">INTEREST</span><strong>Web Development</strong><small>Front-end & web applications</small></div>
+          </div>
+          <a class="text-link" href="#contact">Connect with me <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="eyebrow">WHAT I WORK WITH</p>
+          <h2>My <span>skills.</span></h2>
+          <p class="section-intro">Technologies and tools I am learning and using in my projects.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>HTML5</h3><p>Building structured web pages</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">✧</div><h3>CSS3</h3><p>Styling and responsive layouts</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Adding interactivity to websites</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">Py</div><h3>Python</h3><p>Programming fundamentals</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">C</div><h3>C Programming</h3><p>Core programming concepts</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">⚙</div><h3>Flask & SQLite</h3><p>Basic backend and database work</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">FEATURED WORK</p>
+          <h2>Projects I've <span>built.</span></h2>
+          <p class="section-intro">A practical project where I applied my web development and database skills.</p>
+        </div>
+        <article class="project-card reveal">
+          <div class="project-visual">
+            <div class="mock-browser"><div class="browser-top"><i></i><i></i><i></i><span>cinebook.local</span></div>
+              <div class="mock-content"><div class="mock-brand">CINE<span>BOOK</span></div><div class="mock-title">Find your next<br><b>movie night.</b></div><div class="mock-poster-row"><div class="poster poster-one">MOVIE<br>01</div><div class="poster poster-two">MOVIE<br>02</div><div class="poster poster-three">MOVIE<br>03</div></div></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-type">WEB APPLICATION · 2026</span>
+            <h3>Online Movie Ticket Booking System</h3>
+            <p>A web application where customers can explore movies, view show details and book tickets. It includes customer and admin functionality with database storage.</p>
+            <div class="tag-list"><span>Python</span><span>Flask</span><span>SQLite</span><span>HTML</span><span>CSS</span></div>
+            <p class="project-note">Personal academic project</p>
+          </div>
+        </article>
+        <p class="small-note">More projects will be added as I continue learning and building.</p>
+      </div>
+    </section>
+
+    
+<section class="section certificates-section" id="certificates">
+  <div class="container">
+    <div class="section-heading centered">
+      <p class="eyebrow">MY ACHIEVEMENTS</p>
+      <h2>My <span>Certificates.</span></h2>
+      <p class="section-intro">
+        Certificates and courses that reflect my continuous learning.
+      </p>
+    </div>
+
+    <div class="certificate-grid">
+      <div class="certificate-card">
+        <img src="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate1.jpg.jpg" alt="Certificate 1">
+        <h3>Certificate 1</h3>
+        <a href="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate1.jpg.jpg" target="_blank">View Certificate ↗</a>
+      </div>
+
+      <div class="certificate-card">
+        <img src="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate2.jpg.jpg" alt="Certificate 2">
+        <h3>Certificate 2</h3>
+        <a href="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate2.jpg.jpg" target="_blank">View Certificate ↗</a>
+      </div>
+
+      <div class="certificate-card">
+        <img src="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate3.jpg.jpg" alt="Certificate 3">
+        <h3>Certificate 3</h3>
+        <a href="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate3.jpg.jpg" target="_blank">View Certificate ↗</a>
+      </div>
+
+      <div class="certificate-card">
+        <img src="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate4.jpg.jpg" alt="Certificate 4">
+        <h3>Certificate 4</h3>
+        <a href="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate4.jpg.jpg" target="_blank">View Certificate ↗</a>
+      </div>
+
+      <div class="certificate-card">
+        <img src="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate5.jpg.jpg" alt="Certificate 5">
+        <h3>Certificate 5</h3>
+        <a href="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate5.jpg.jpg" target="_blank">View Certificate ↗</a>
+      </div>
+
+      <div class="certificate-card">
+        <img src="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate6.jpg.jpg" alt="Certificate 6">
+        <h3>Certificate 6</h3>
+        <a href="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate6.jpg.jpg" target="_blank">View Certificate ↗</a>
+      </div>
+
+      <div class="certificate-card">
+        <img src="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate7.jpg.jpg" alt="Certificate 7">
+        <h3>Certificate 7</h3>
+        <a href="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate7.jpg.jpg" target="_blank">View Certificate ↗</a>
+      </div>
+
+      <div class="certificate-card">
+        <img src="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate8.jpg.jpg" alt="Certificate 8">
+        <h3>Certificate 8</h3>
+        <a href="C:\Users\praxp\OneDrive\Desktop\pratiksha-personal-portfolio\personal-portfolio\certificates\certificate8.jpg.jpg" target="_blank">View Certificate ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-card reveal">
+        <p class="eyebrow">HAVE AN OPPORTUNITY?</p>
+        <h2>Let's build something <span>great.</span></h2>
+        <p>I am looking for opportunities to learn, contribute and grow as a web developer. Feel free to get in touch.</p>
+        <div class="contact-actions">
+          <!-- Replace the example email with your real email address. -->
+          <a class="btn btn-light" href="mailto:your-email@example.com" id="emailLink">Email Me <span>↗</span></a>
+          <!-- Replace # with your LinkedIn profile URL. -->
+          <a class="btn btn-contact-outline" href="#" id="linkedinLink" target="_blank" rel="noopener">LinkedIn Profile <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="logo" href="#home">PP<span>.</span></a><p>Designed & built with care by Pratiksha Potdar.</p><a href="#home" class="back-top">Back to top ↑</a></div>
+    <p class="copyright">© <span id="year"></span> Pratiksha Potdar. All rights reserved.</p>
+  </footer>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+</body>
+</html>
